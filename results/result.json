@@ -1,0 +1,17 @@
+{
+ "name": "unsb_scan",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "no loss decrease",
+ "metric": "NMI",
+ "value": 0.6001,
+ "chance": 0.0258,
+ "first10_loss": -15.94337,
+ "last10_loss": -17.03133,
+ "gpu_h": 0.002,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 07:03",
+ "notes": "SCAN (Van Gansbeke et al. 2020) clustering step: 20 nearest neighbours mined on frozen ImageNet ResNet-18 features (Workshop substitute for the SimCLR pretext), MLP head trained with the SCAN loss (neighbour consistency - 5 x entropy); no self-labelling step; ACC 0.491, 36 clusters used; seed 777"
+}
